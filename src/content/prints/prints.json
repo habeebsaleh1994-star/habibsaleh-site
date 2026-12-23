@@ -13,6 +13,18 @@
           "saatchi": "https://www.saatchiart.com/en-lb/print/Photography-Colored-Air-An-olive-tree-among-poppies-Joun-2026/3077749/14188053/view"
         },
         {
+          "title": "Poppies in the last light, Joun",
+          "year": "2026",
+          "photo": "colored-air/HS-ColoredAir-2026-03.JPG",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Colored-Air-Poppies-in-the-last-light-Joun-2026/3077749/14554295/view"
+        },
+        {
+          "title": "Hands full of orange blossom, Joun",
+          "year": "2024",
+          "photo": "colored-air/HS-ColoredAir-2025-17.JPG",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Colored-Air-Hands-full-of-orange-blossom-Joun-2024/3077749/14554297/view"
+        },
+        {
           "title": "Kids playing football in Ancient Sidon",
           "year": "2023",
           "photo": "colored-air/HS-ColoredAir-2025-19.JPG",
@@ -75,6 +87,18 @@
           "title": "A gate's shadow, Joun",
           "photo": "what-light-knows-about-us/what-light-knows-about-us-13.jpg",
           "saatchi": "https://www.saatchiart.com/en-lb/print/Photography-What-Light-Knows-About-Us-A-gate-s-shadow-Joun/3077749/14177025/view"
+        },
+        {
+          "title": "A living room",
+          "year": "2026",
+          "photo": "prints/a-living-room.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-What-Light-Knows-About-Us-A-living-room-2026/3077749/14554299/view"
+        },
+        {
+          "title": "Picking loquats",
+          "year": "2025",
+          "photo": "prints/picking-loquats.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-What-Light-Knows-About-Us-Picking-loquats-2025/3077749/14554321/view"
         }
       ]
     },
@@ -141,6 +165,12 @@
           "year": "2025",
           "photo": "before-it-disappears/before-it-disappears-01.jpg",
           "saatchi": "https://www.saatchiart.com/en-lb/print/Photography-Before-It-Disappears-Kids-running-and-playing-Joun-2025/3077749/14175599/view"
+        },
+        {
+          "title": "Two men sharing grapefruits",
+          "year": "2023",
+          "photo": "before-it-disappears/before-it-disappears-18.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Before-It-Disappears-Two-men-sharing-grapefruits-2023/3077749/14554259/view"
         }
       ]
     },
@@ -183,6 +213,74 @@
           "year": "2025",
           "photo": "when-roses-bloom/IMG_0439.JPG",
           "saatchi": "https://www.saatchiart.com/en-lb/print/Photography-When-Roses-Bloom-Both-hands-full-of-pink-roses-2025/3077749/14176553/view"
+        }
+      ]
+    },
+    {
+      "title": "Where Language Falters",
+      "years": "2023 — Ongoing",
+      "prints": [
+        {
+          "title": "A man crossing the courtyard",
+          "year": "2023",
+          "photo": "prints/a-man-crossing-the-courtyard.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Where-Language-Falters-A-man-crossing-the-courtyard-2023/3077749/14554353/view"
+        },
+        {
+          "title": "At the market",
+          "year": "2023",
+          "photo": "prints/at-the-market.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Where-Language-Falters-At-the-market-2023/3077749/14554327/view"
+        },
+        {
+          "title": "Two children on the road",
+          "year": "2025",
+          "photo": "prints/two-children-on-the-road.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Where-Language-Falters-Two-children-on-the-road-2025/3077749/14554355/view"
+        },
+        {
+          "title": "Folded hands",
+          "year": "2025",
+          "photo": "prints/folded-hands.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Where-Language-Falters-Folded-hands-2025/3077749/14554357/view"
+        },
+        {
+          "title": "A dove at the window",
+          "year": "2024",
+          "photo": "prints/a-dove-at-the-window.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Where-Language-Falters-A-dove-at-the-window-2024/3077749/14554301/view"
+        },
+        {
+          "title": "The sea castle, Sidon",
+          "year": "2023",
+          "photo": "prints/the-sea-castle.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-Where-Language-Falters-The-sea-castle-Sidon-2023/3077749/14554409/view"
+        }
+      ]
+    },
+    {
+      "title": "After the Weather",
+      "years": "2026",
+      "prints": [
+        {
+          "title": "Red roses",
+          "photo": "after-the-weather/DSC_5240.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-After-the-Weather-Red-roses/3077749/14554339/view"
+        },
+        {
+          "title": "Sunset between two houses",
+          "photo": "after-the-weather/DSC_5255.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-After-the-Weather-Sunset-between-two-houses/3077749/14554373/view"
+        },
+        {
+          "title": "Olive trees and hills",
+          "photo": "after-the-weather/DSC_5238.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-After-the-Weather-Olive-trees-and-hills/3077749/14554375/view"
+        },
+        {
+          "title": "Pink roses",
+          "photo": "after-the-weather/DSC_5256.jpg",
+          "saatchi": "https://www.saatchiart.com/print/Photography-After-the-Weather-Pink-roses/3077749/14554371/view"
         }
       ]
     }
